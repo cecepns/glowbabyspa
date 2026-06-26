@@ -1,0 +1,16 @@
+{
+  "name": "GlowBabySpa POS",
+  "short_name": "GlowBabySpa",
+  "description": "Point of Sale System for GlowBabySpa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
